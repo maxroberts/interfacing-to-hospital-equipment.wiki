@@ -8,4 +8,9 @@ Medical professionals: please add specific requests to each device to clarify wh
 
 
 ## List of Devices:
-- Alaris IV pumps
+- Alaris IV pumps ([wiki](https://github.com/maxroberts/interfacing-to-hospital-equipment/wiki/Alaris-IV-Pumps), [files](https://github.com/maxroberts/interfacing-to-hospital-equipment/tree/master/Alaris-IV-pumps))
+- Phillips Monitors ([wiki](https://github.com/maxroberts/interfacing-to-hospital-equipment/wiki/Phillips-Monitors), [files](https://github.com/maxroberts/interfacing-to-hospital-equipment/tree/master/Phillips-monitors))
+- Puritan-Bennett 840 Ventilators ([wiki](https://github.com/maxroberts/interfacing-to-hospital-equipment/wiki/Puritan-Bennett-840-Ventilators), [files](https://github.com/maxroberts/interfacing-to-hospital-equipment/tree/master/Puritan-Bennett-840-ventilators))
+- Respironics V60 Ventilator ([wiki](https://github.com/maxroberts/interfacing-to-hospital-equipment/wiki/Respironics-V60-Ventilator), [files](https://github.com/maxroberts/interfacing-to-hospital-equipment/tree/master/Respironics-v60-ventilator))
+- Dash 3000 Bedside Monitor ([wiki](https://github.com/maxroberts/interfacing-to-hospital-equipment/wiki/Dash-3000-Bedside-Monitor), [files](https://github.com/maxroberts/interfacing-to-hospital-equipment/tree/master/Dash-3000-monitor))
+- Braun Infusomat Space Pump ([wiki](https://github.com/maxroberts/interfacing-to-hospital-equipment/wiki/Braun-Infusomat-Space-Pump), [files](https://github.com/maxroberts/interfacing-to-hospital-equipment/tree/master/Braun-infusomat-pump))
